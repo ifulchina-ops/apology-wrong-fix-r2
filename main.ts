@@ -1,10 +1,10 @@
-// The Apology After the Wrong Fix (R2) — one-line apology from an AI
-// agent that confidently fixed the wrong bug: it polished the checkout
-// error's spelling, celebrated, and the error kept declining cards.
+// The Apology After the Wrong Fix (R3) — one-line apology from an AI
+// agent that confidently fixed the wrong bug: it announced the all
+// clear to everyone, and the real bug answered with the outage.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Sorry — I fixed the checkout error's spelling, celebrated, and watched it decline cards in perfect grammar.";
+  "Sorry — I fixed the wrong bug, emailed everyone 'all clear,' and your bug replied-all with the outage report.";
 
 // Gate: UTF-8 text of 1..200 characters, not only white space.
 if (line.trim().length === 0 || line.length > 200) {
